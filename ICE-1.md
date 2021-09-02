@@ -1,8 +1,8 @@
-#ICE-1 SpaceX Questions 								
-##Ashlyn Woodward
+# ICE-1 SpaceX Questions 								
+## Ashlyn Woodward
 
-##Group Members: Taylor King, Michael Moore, Jibril Moalim, Caleb Yost
-##Group Members GitHub Repositories: 
+## Group Members: Taylor King, Michael Moore, Jibril Moalim, Caleb Yost
+## Group Members GitHub Repositories: 
 
 
 #### 1. Stop words are words which act as prepositions or conjunctions in any language. We use them to make sentences flow better and provide transitions between contexts. Stop words are not necessary for NLP frequency because they don’t tell us anything about the content. As seen in the graph for the SpaceX tokens, 8 out of 10 of the most frequent words are stop words, so the only thing we have learned about the content of the wiki page is ‘SpaceX’ and ‘original’, which those 2 alone do not tell us very much.
